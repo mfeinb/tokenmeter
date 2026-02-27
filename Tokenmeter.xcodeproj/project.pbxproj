@@ -1,0 +1,258 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		753DD5C4E099403CAC685926 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B934C92D6944498A900846 /* main.swift */; };
+		0533609AA8FD457084EEC6E8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB98B6134127461186DFBF88 /* AppDelegate.swift */; };
+		A79A8614B2C74FA290FA4C0B /* UsageDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FD70259F7AC4654B430E946 /* UsageDataManager.swift */; };
+		E5BA72646A8F4A3DA4BEFF12 /* MenuBarContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA29681D31824E18A1D20AAA /* MenuBarContentView.swift */; };
+		4A6801A38E8246C5B93E4372 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75BF7C53B361496189933594 /* SettingsView.swift */; };
+		69696EF835A74EF6A9EECDA0 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DB6AF2C4C6342C087B88F4F /* NotificationManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		10B934C92D6944498A900846 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = main.swift; path = "Sources/ClaudeTracker/main.swift"; sourceTree = SOURCE_ROOT; };
+		DB98B6134127461186DFBF88 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = "Sources/ClaudeTracker/AppDelegate.swift"; sourceTree = SOURCE_ROOT; };
+		0FD70259F7AC4654B430E946 /* UsageDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = UsageDataManager.swift; path = "Sources/ClaudeTracker/UsageDataManager.swift"; sourceTree = SOURCE_ROOT; };
+		FA29681D31824E18A1D20AAA /* MenuBarContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MenuBarContentView.swift; path = "Sources/ClaudeTracker/MenuBarContentView.swift"; sourceTree = SOURCE_ROOT; };
+		75BF7C53B361496189933594 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = "Sources/ClaudeTracker/SettingsView.swift"; sourceTree = SOURCE_ROOT; };
+		6DB6AF2C4C6342C087B88F4F /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NotificationManager.swift; path = "Sources/ClaudeTracker/NotificationManager.swift"; sourceTree = SOURCE_ROOT; };
+		82D89B4AD02D4C6197EE7E4C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "Tokenmeter-Info.plist"; sourceTree = SOURCE_ROOT; };
+		FE9128FF892943A29A318E29 /* Tokenmeter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Tokenmeter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CA796BA1EF5748CB841DE32D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A361B8518EEA4F08B8DBD176 = {
+			isa = PBXGroup;
+			children = (
+				16700B628A734653A287C65B /* Sources */,
+				82D89B4AD02D4C6197EE7E4C /* Info.plist */,
+				D8FE6C1AAAEA45D591E11196 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		16700B628A734653A287C65B /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				10B934C92D6944498A900846 /* main.swift */,
+				DB98B6134127461186DFBF88 /* AppDelegate.swift */,
+				0FD70259F7AC4654B430E946 /* UsageDataManager.swift */,
+				FA29681D31824E18A1D20AAA /* MenuBarContentView.swift */,
+				75BF7C53B361496189933594 /* SettingsView.swift */,
+				6DB6AF2C4C6342C087B88F4F /* NotificationManager.swift */,
+			);
+			name = Sources;
+			sourceTree = "<group>";
+		};
+		D8FE6C1AAAEA45D591E11196 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FE9128FF892943A29A318E29 /* Tokenmeter.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C044BFEA88F244E697D4B36A /* Tokenmeter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DD633F076D66404C871026F4;
+			buildPhases = (
+				D7971E70F1F34F8995701368 /* Sources */,
+				CA796BA1EF5748CB841DE32D /* Frameworks */,
+				E5D276126F6B484D8F1FFCE2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Tokenmeter;
+			productName = Tokenmeter;
+			productReference = FE9128FF892943A29A318E29 /* Tokenmeter.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5E20712348B94AFA95554AB1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					C044BFEA88F244E697D4B36A = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 94D414341FFB461D9AA0CAB8;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A361B8518EEA4F08B8DBD176;
+			productRefGroup = D8FE6C1AAAEA45D591E11196 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C044BFEA88F244E697D4B36A /* Tokenmeter */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E5D276126F6B484D8F1FFCE2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D7971E70F1F34F8995701368 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				753DD5C4E099403CAC685926 /* main.swift in Sources */,
+				0533609AA8FD457084EEC6E8 /* AppDelegate.swift in Sources */,
+				A79A8614B2C74FA290FA4C0B /* UsageDataManager.swift in Sources */,
+				E5BA72646A8F4A3DA4BEFF12 /* MenuBarContentView.swift in Sources */,
+				4A6801A38E8246C5B93E4372 /* SettingsView.swift in Sources */,
+				69696EF835A74EF6A9EECDA0 /* NotificationManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4DE4FD9C8C1B43989D8498C2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Tokenmeter-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.local.Tokenmeter";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DE76FFB476514D93BCF66BE8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Tokenmeter-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.local.Tokenmeter";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		EB442C08B4194FC097E486CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7C7C3D8737C74BF18D414233 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		94D414341FFB461D9AA0CAB8 /* Build configuration list for PBXProject "Tokenmeter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB442C08B4194FC097E486CA /* Debug */,
+				7C7C3D8737C74BF18D414233 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DD633F076D66404C871026F4 /* Build configuration list for PBXNativeTarget "Tokenmeter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DE4FD9C8C1B43989D8498C2 /* Debug */,
+				DE76FFB476514D93BCF66BE8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5E20712348B94AFA95554AB1 /* Project object */;
+}

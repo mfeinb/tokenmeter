@@ -1,0 +1,18 @@
+# Xcode
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcshareddata/
+DerivedData/
+*.ipa
+*.xcarchive
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Claude Code project settings
+.claude/
+
+# Generated
+generate_xcodeproj.py
